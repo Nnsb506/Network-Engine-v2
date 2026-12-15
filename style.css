@@ -1,0 +1,15 @@
+/* style.css — base look for index.html (same colour tokens as the test page) */
+:root{--bg:#f6f7f9;--fg:#1b1f24;--mut:#5b6570;--card:#fff;--ok:#1f8a3b;--bad:#c62828;--bd:#d8dde3;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15181c;--fg:#e6e8eb;--mut:#9aa4af;--card:#1e2328;--ok:#5ac777;--bad:#ff7b72;--bd:#323941}}
+:root[data-theme="dark"]{--bg:#15181c;--fg:#e6e8eb;--mut:#9aa4af;--card:#1e2328;--ok:#5ac777;--bad:#ff7b72;--bd:#323941}
+body{margin:0;padding:20px;background:var(--bg);color:var(--fg);font:16px/1.55 -apple-system,system-ui,sans-serif}
+main{max-width:640px;margin:0 auto}
+h1{font-size:22px;margin:8px 0 4px}
+.sub{color:var(--mut);margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;margin:10px 0}
+.ok{color:var(--ok);font-weight:700}
+.bad{color:var(--bad);font-weight:700}
+.mono{font-family:ui-monospace,Menlo,monospace;font-size:13px;overflow-wrap:anywhere}
+details summary{cursor:pointer;color:var(--mut)}
+a{color:inherit}
