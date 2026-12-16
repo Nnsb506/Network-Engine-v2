@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>محاكي الشبكات</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="bar">
+  <button id="back" class="ico" aria-label="رجوع" hidden>→</button>
+  <b id="ttl">محاكي الشبكات</b>
+  <span id="eng" class="chip"></span>
+</header>
+
+<main id="app" data-s="start">
+  <section id="s-start" class="screen">
+    <div class="hero">
+      <div class="logo">🖧</div>
+      <h1>محاكي الشبكات</h1>
+      <p>ابنِ شبكتك، وصّل الأجهزة، واختبرها بأوامر Cisco.</p>
+      <button id="new" class="big">ابدأ مشروعك</button>
+      <button id="cont" class="big alt" hidden>متابعة المشروع المحفوظ</button>
+    </div>
+  </section>
+
+  <section id="s-office" class="screen">
+    <p class="mut">اضغط على جهاز PC لإعداده، أو على الراك لإضافة أجهزة الشبكة.</p>
+    <div id="office"></div>
+  </section>
+
+  <section id="s-rack" class="screen">
+    <div class="rackbar"><b>الراك</b><button id="add" class="big sm">+ إضافة جهاز</button></div>
+    <div id="rack"></div>
+  </section>
+</main>
+
+<div id="sheet" class="modal" hidden>
+  <div class="panel">
+    <div class="ph"><b id="sh-t"></b><button id="sh-x" class="ico" aria-label="إغلاق">✕</button></div>
+    <nav id="tabs"></nav>
+    <div id="sb"></div>
+  </div>
+</div>
+<div id="picker" class="modal" hidden></div>
+<div id="toast"></div>
+
+<script src="engine.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
